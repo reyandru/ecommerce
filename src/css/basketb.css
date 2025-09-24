@@ -1,0 +1,229 @@
+.header-name{
+  margin-right: 200px;
+}
+
+.baseballH{
+  background-color: grey;
+}
+
+.volleballH{
+  background-color: rgb(36, 36, 254);
+}
+
+.basketballH{
+  background-color: red;
+}
+
+.soccerH{
+  background-color: gray;
+}
+
+.tennisH{
+  background-color: green;
+}
+
+.ball-filter-bar{
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+
+.ball-search-input{
+  width: 70%;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 20px;
+}
+
+.ball-filter-label{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 18px;
+  width: 20%;
+  height: 100%;
+}
+
+.ball-filter-label > select{
+  width: 60%;
+  cursor: pointer;
+  height: 70%;
+}
+
+.ball-products-section {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  height: 33rem;
+}
+
+.ball-product-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  border: 4px solid black;
+  border-radius: 20px;
+  width: 18%;
+  height: 250px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.ball-product-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  height: 40%;
+  width: 95%;
+  border-bottom: 2px solid black;
+}
+
+.ball-product-brand,
+.ball-product-price {
+  margin: 0;
+  height: 10%;
+}
+
+.ball-product-brand {
+  font-size: 30px;
+}
+
+.ball-product-price {
+  font-size: 25px;
+}
+
+.ball-card-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  height: 20%;
+}
+
+.ball-card-buttons > button {
+  height: 60%;
+  width: 40%;
+  border-radius: 20px;
+  background-image: linear-gradient(to right, green, rgb(80, 218, 82));
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+}
+
+.ball-modal-image {
+  height: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45%;
+}
+
+.ball-modal-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  width: 58%;
+  height: 90%;
+  position: relative;
+}
+
+.ball-modal-name {
+  height: 20%;
+  margin: 10px;
+  text-align: center;
+  font-size: 37px;
+}
+
+.ball-modal-price {
+  font-size: 30px;
+  height: 10%;
+  margin: 10px;
+  text-align: center;
+}
+
+.ball-modal-brand {
+  font-size: 35px;
+  height: 10%;
+  margin: 0;
+  text-align: center;
+}
+
+.ball-modal-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  height: 15%;
+}
+
+.ball-modal-buttons > button {
+  height: 60%;
+  width: 40%;
+  border-radius: 20px;
+  background-image: linear-gradient(to right, green, rgb(80, 218, 82));
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+}
+
+.ball-modal-close {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+}
+
+.ball-modal-costqty {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 20%;
+}
+
+.ball-modal-costqty > label {
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 35%;
+  height: 90%;
+  font-weight: bold;
+}
+
+.ball-modal-costqty > label > h2 {
+  font-weight: 400;
+  font-size: 22px;
+}
+
+.ball-modal-costqty > label > input {
+  width: 140px;
+  height: 40%;
+  padding: 5px;
+  font-size: 18px;
+}
+
+.ball-empty-message {
+  width: 100%;
+  height: 90%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ball-empty-text {
+  margin: 0;
+  color: grey;
+}

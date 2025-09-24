@@ -1,0 +1,185 @@
+.add-section{
+  height: 99vh;
+}
+
+.top-section{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 10px;
+  height: 10%;
+}
+
+.stocks-prod{
+  margin-right: 200px;
+  font-size: 70px;
+}
+
+.data-products{
+  height: 73.5%;
+  overflow: auto;
+  position: relative;
+}
+
+.addprod-table{
+  border-collapse: collapse;
+  height: 10%;
+  width: 100%;
+}
+.addProd-table-cell, .addprod-table-header{
+  padding: 5px 10px;
+  text-align: left;
+  font-size: 22px;
+}
+
+
+.addprod-table-row{
+  border: 1px solid black;
+}
+
+.position{
+  height: 80%;
+  top: 30px;
+  background-color: white;
+  flex-direction: column;
+}
+
+.overlap-addprod{
+  height: 82.6%;
+  width: 100%;
+  top: 130px;
+  background-color: rgba(150, 149, 149, 0.4);
+}
+
+.add-prod{
+  background-image: linear-gradient(to left, rgb(9, 205, 9), rgb(25, 245, 88));
+  color: white;
+  height: 55%;
+  width: 8%;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+}
+
+.remove-prod{
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.close-add-modal{
+  position: absolute;
+  top: 70px;
+  right: 320px;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+}
+
+.produc-title{
+  font-size: 50px;
+  margin-top: 30px;
+  margin-bottom: 0;
+}
+
+.fields{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-around;
+  flex-direction: column;
+  width: 100%;
+  height: 75%;
+}
+
+label{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 5px;
+  height: 10%;
+  width: 100%;
+}
+
+.priceQty{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+label > p{
+  border: 1px solid black;
+  padding: 5px;
+  width: 20%;
+  text-align: center;
+  font-size: 22px;
+}
+
+
+.fields > label> input{
+  width: 72%;
+  height: 90%;
+}
+
+input{
+  padding-inline:10px;
+  font-size: 20px;
+}
+
+.fields > label>select{
+  width: 75%;
+  height: 110%;
+  font-size: 20px;
+}
+
+.priceQty > label{
+  width: 50%;
+  height: 100%;
+}
+
+.priceQty > label > p{
+  border: 1px solid black;
+  padding: 5px;
+  width: 42%;
+  text-align: center;
+  font-size: 22px;
+  margin: 5px;
+}
+
+.priceQty > label > input{
+  width: 42%;
+  height: 60%;
+}
+
+.add-products{
+  background-image: linear-gradient(to left, rgb(9, 205, 9), rgb(25, 245, 88));
+  color: white;
+  height: 30%;
+  width: 15%;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  align-self: flex-end;
+  margin: 5px;
+}
+
+.empty-products-storage{
+  width: 99.9%;
+  height: 90%;
+  display:flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+}
+
+.empty-products {
+  margin: 0;
+  color: grey;
+}

@@ -1,0 +1,230 @@
+.nav-icons{
+  margin-left: 160px;
+  width: 65%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.filter-bar{
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.prod-conts.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.search-input{
+  width: 45%;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 20px;
+}
+
+.filter-label{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 18px;
+  width: 20%;
+  height: 100%;
+}
+
+select{
+  width: 60%;
+  cursor: pointer;
+  height: 70%;
+}
+
+.add-button{
+  height: 40px;
+  background-image: linear-gradient(to left, rgb(9, 205, 9), rgb(25, 245, 88));
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+}
+
+.products-section{
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  height: 33rem;
+}
+
+.prod-conts{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  border: 4px solid black;
+  border-radius: 20px;
+  width: 18%;
+  height: 260px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.prod-image{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  height: 40%;
+  width: 95%;
+  border-bottom: 5px solid black;
+}
+
+.prod-name, .prod-price{
+  margin: 0;
+  height: 10%;
+}
+
+.prod-name{
+  font-size: 30px;
+}
+
+.prod-price{
+  font-size: 25px;
+}
+
+.buttons{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  height: 20%;
+}
+
+.buttons > button{
+  height: 60%;
+  width: 40%;
+  border-radius: 20px;
+  background-image: linear-gradient(to right , green,rgb(80, 218, 82));
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+}
+
+.prod-modal-image{
+  height: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45%;
+}
+
+.prod-modal-desc{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  width: 58%;
+  height: 90%;
+  position: relative;
+}
+
+.prod-modal-name{
+  height: 20%;
+  margin: 10px;
+  text-align: center;
+  font-size: 37px;
+}
+
+.prod-modal-price{
+  font-size: 30px;
+  height: 10%;
+  margin: 10px;
+  text-align: center;
+}
+
+.prod-modal-brand{
+  font-size: 35px;
+  height: 10%;
+  margin: 0;
+  text-align: center;
+}
+
+.modal-buttons{  
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  height: 15%;
+}
+
+.modal-buttons > button{
+  height: 60%;
+  width: 40%;
+  border-radius: 20px;
+  background-image: linear-gradient(to right , green,rgb(80, 218, 82));
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+}
+
+.close-modal{
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+}
+
+.costQty{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 20%;
+}
+
+
+.costQty > label{
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 35%;
+  height: 90%;
+  font-weight: bold;
+}
+
+.costQty > label > h2{
+  font-weight: 400;
+  font-size: 22px;
+}
+
+.costQty > label > input{
+  width: 140px;
+  height: 40%;
+  padding: 5px;
+  font-size: 18px;
+}
+
+.costQty > label > #cost{
+  overflow: hidden;
+}
+.empty-storage-msg{
+  width: 100%;
+  height: 90%;
+  display:flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.empty-storage {
+  margin: 0;
+  color: grey;
+}

@@ -1,0 +1,87 @@
+.header{
+  width: 100%;
+  height: 5.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+}
+
+.nav-section{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 60%;
+}
+
+.name{  
+  text-align: center;
+  width: 100%;
+  color: white;
+  font-size: 26px;
+}
+
+.cart-profile-section{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 55%;
+  padding-inline: 5px;
+}
+
+.profile-section{
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 55%;
+  padding-inline: 5px;
+}
+
+.profile-wrapper{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: relative;
+  border: 1px solid white;
+  width: 75%;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+  height: 60px;
+}
+
+.dropdown-menu{
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  top: 76px;
+  background-color: rgba(6, 250, 2, 0.795);
+  width: 100%;
+  height: 0;
+  overflow: hidden;
+  transition: 0.3s ease;
+  z-index: 99;
+}
+
+.dropdown-item{
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 10px;
+  padding-inline-start: 15px;
+  width: 100%;
+  height: 40%;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.open{
+  height: 8rem;
+}
+
+.dropdown-item:hover{
+  background-color: rgba(3, 3, 3, 0.55);
+  color: rgb(5, 221, 9);
+}
